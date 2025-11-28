@@ -1,0 +1,713 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+overflow: auto;
+}
+body{
+ overflow-x: hidden;
+
+
+
+}
+
+
+
+.image{
+width: 842;
+height: 597;
+opacity: 1;
+top: 20px;
+left: 331px;
+}
+
+.slider {
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+  position: relative;
+  background: #000;
+}
+
+.slides {
+  width: 400%;
+  height: 100%;
+  display: flex;
+}
+
+.slides input {
+  display: none;
+}
+
+.slide {
+  width: 25%;
+  transition: 0.6s;
+}
+
+.slide img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+
+#r1:checked ~ .s1 {
+  margin-left: 0;
+}
+#r2:checked ~ .s1 {
+  margin-left: -25%;
+}
+#r3:checked ~ .s1 {
+  margin-left: -50%;
+}
+#r4:checked ~ .s1 {
+  margin-left: -75%;
+}
+
+
+.navigation {
+  position: absolute;
+  bottom: 15px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.bar {
+  width: 12px;
+  height: 12px;
+  border: 2px solid white;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.bar:hover {
+  background: #d84343;
+}
+
+
+
+body {
+   overflow-x: hidden;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff;
+}
+
+.hd {
+  padding: 40px 60px 0;
+}
+
+.tag {
+  color: red;
+  font-size: 14px;
+  margin: 0;
+}
+
+.hd h2 {
+  font-size: 28px;
+  margin: 5px 0 20px 0;
+}
+
+.pr {
+  display: flex;
+  width: 100%;
+  height: 80vh;
+}
+
+.lp {
+  flex: 1;
+}
+
+.lp img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.rp {
+  flex: 1;
+  background: #fbd58f;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.st {
+  color: #2b67f6;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+h1 {
+  font-size: 36px;
+  margin: 0 0 10px 0;
+}
+
+.ds {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.time {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.time div {
+  background: white;
+  padding: 10px 15px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.tm span {
+  display: block;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+button {
+  background: black;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+
+.ridsh {
+    padding: 20px;
+}
+
+.hindrith {
+    margin-bottom: 20px;
+}
+
+.tagg {
+    background: red;
+    color: white;
+    font-size: 12px;
+    padding: 4px 7px;
+    width: fit-content;
+}
+
+.shopname {
+    border-bottom: 2px solid black;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.kolbik {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.mendro {
+    background: #eceff1;
+    padding: 10px;
+    border-radius: 10px;
+   
+}
+.dan{
+  width:100%;
+  height: 90%;
+}
+.bigg {
+    grid-row: span 2;
+   
+}
+
+.pic {
+    width: 100%;
+}
+
+.namee {
+    margin: 10px 0;
+}
+
+.linkk {
+    text-decoration: none;
+    color: black;
+    font-size: 13px;
+}
+
+.box {
+    padding: 20px;
+}
+
+.small-text {
+    color: red;
+    font-size: 14px;
+}
+
+.big-title {
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.phone-block {
+    background: #222;
+    padding: 30px;
+    border-radius: 10px;
+    display: flex;
+}
+
+.left-side {
+    color: white;
+    width: 50%;
+}
+
+.mini {
+    color: #ccc;
+}
+
+.phone-title {
+    font-size: 40px;
+    margin: 10px 0;
+}
+
+.pro {
+    font-weight: bold;
+}
+
+.under-text {
+    color: #bbb;
+}
+
+.btn {
+    margin-top: 15px;
+    padding: 8px 15px;
+    border: 1px solid white;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+    text-decoration-line: none;
+}
+
+.phone-pic {
+    width: 250px;
+    margin-left: 20px;
+}
+
+
+.Feedbackcorner{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    height: 530px;
+    margin-top: 120px;
+}
+.divs3{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 1500px;
+    height: 300px;
+    margin: auto;
+}
+.divs3child{
+    width: 434px;
+    height: 253px;
+}
+.divs3child p{
+  line-height: 1.5;
+}
+
+
+.ruki9 {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.bobi3 {
+    border: 1px solid #ccc;
+    padding: 15px;
+    width: 200px;
+    text-align: center;
+}
+
+.kartinka {
+    width: 100%;
+}
+
+.knopka1 {
+    padding: 8px 15px;
+    border: 1px solid black;
+    background: white;
+    cursor: pointer;
+}
+
+
+.shopcollection{
+    width: 311px;
+    height: 114px;
+    margin-top: 30px;
+    margin-left: 100px;
+    border: 1px solid black;
+}
+.miniredbossdiv{
+    display: flex;
+    color: red;
+    font-weight: bold;
+    gap: 10px;
+}
+.minired{
+    width: 20px;
+    height: 40px;
+    border-radius: 7px;
+    background-color: red;
+}
+
+.allbox {
+    display: flex;
+}
+
+.item {
+    width: 25%;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+.picimg {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.knopkadark {
+    padding: 10px 20px;
+    border: 1px solid black;
+    background: white;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.noki3 {
+    background: #f4f4f4;
+}
+
+.tiri4 {
+    background: #fafafa;
+}
+
+.popa7 {
+    background: #ffffff;
+}
+
+.darki2 {
+    background: #333;
+    color: white;
+}
+
+.darki2 .knopkadark {
+    background: #000;
+    color: white;
+    border: 1px solid white;
+}
+
+.fut1 {
+    display: flex;
+    background: #d94848;
+    color: white;
+    padding: 40px;
+    gap: 40px;
+}
+
+.futbox4 {
+    width: 20%;
+}
+
+.inp1 {
+    padding: 8px;
+    width: 150px;
+    border: none;
+}
+
+.qr1 {
+    width: 90px;
+}
+
+.store1 {
+    width: 120px;
+    margin-top: 10px;
+}
+
+.lastline {
+    background: #d94848;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border-top: 1px solid #ef7777;
+    font-size: 14px;
+}
+
+        
+        
+     .savg {
+            background-color: #ff6b6b;
+            color: white;
+            text-align: center;
+            padding: 8px;
+            font-size: 12px;
+         }
+        
+        .naynanay {
+            background-color: white;
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+           }
+        
+        .lego {
+            font-size: 20px;
+            font-weight: bold;
+            color: #333;
+        }
+        
+        .mau {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+        
+        .mau a {
+            text-decoration: none;
+            color: #666;
+            font-size: 14px;
+        }
+          .btn {
+            background-color: #ff4444;
+            color: white;
+            padding: 6px 15px;
+            border: none;
+            cursor: pointer;
+            border-radius: 3px;
+           margin-bottom: 20px;
+        }
+        
+        .sea {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        
+        }
+        
+        .sear {
+            padding: 6px;
+            border: 1px solid #ddd;
+            width: 200px;
+        }
+        header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 120px;
+   
+}
+.head_top_div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 69px;
+    color: white;
+    font-weight: 100;
+    background-color:red;
+}
+.head_elements{
+width: 100%;
+display: flex;
+justify-content: space-around;
+align-items: center;
+
+}
+.head_left{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+nav{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+nav a{
+    text-decoration: none;
+    color: black;
+    
+}
+nav a:first-child{
+    border-bottom: 1px solid rgb(0, 0, 0);
+}
+.shop_btn{
+    padding: 4px 18px;
+    border: none;
+    border-radius: 5px;
+    font-size: 20px;
+    background-color: red;
+    color: white;
+}
+.head_right{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 20px;
+}
+.head_right input{
+    text-align: center;
+    outline: none;
+    padding: 5px;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(183, 183, 183);
+}
+.log_btn{
+     padding: 4px 18px;
+    border: none;
+    border-radius: 5px;
+    font-size: 20px;
+    background-color: red;
+    color: white;
+}
+.shopnow_link{
+    color: white;
+    font-weight: bold;
+}
+
+.producbutton{
+  background-color:red;
+  color: white;
+  border: none;
+  padding: 13px;
+  font-size: 14px;
+  border-radius: 3px;
+}
+.superenigma {
+            background-color: #ff6b6b;
+            color: white;
+            padding: 40px 20px;
+            margin-top: 80px;
+         
+        }
+        
+        .enigma {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            gap: 50px;
+        }
+        
+     
+        
+        .sigma h3 {
+            font-size: 16px;
+            margin-bottom: 15px;
+        }
+        
+        .sigma p, .sigma a {
+            font-size: 13px;
+            color: white;
+            text-decoration: none;
+            line-height: 2;
+            display: block;}
+              .savg {
+            background-color: #ff6b6b;
+            color: white;
+            text-align: center;
+            padding: 8px;
+            font-size: 12px;
+         }
+     .savg {
+            background-color: #ff6b6b;
+            color: white;
+            text-align: center;
+            padding: 8px;
+            font-size: 12px;
+         }
+        
+        .naynanay {
+            background-color: white;
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+           }
+        
+        .lego {
+            font-size: 20px;
+            font-weight: bold;
+            color: #333;
+        }
+        
+        .mau {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+        
+        .mau a {
+            text-decoration: none;
+            color: #666;
+            font-size: 14px;
+        }
+          .btn {
+            background-color: #ff4444;
+            color: white;
+            padding: 6px 15px;
+            border: none;
+            cursor: pointer;
+            border-radius: 3px;
+           margin-bottom: 20px;
+        }
+        
+        .sea {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        
+        }
+        
+        .sear {
+            padding: 6px;
+            border: 1px solid #ddd;
+            width: 200px;
+        }
+   
+.gg {
+  margin: 300px;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+.table {
+ 
+  display: block;
+}
+
+
+.enigma {
+  flex-wrap: wrap;
+}
+
+
+
+.asduf{
+text-decoration-line: none;
+
+}

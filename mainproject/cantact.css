@@ -1,0 +1,264 @@
+
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 0px;
+            margin: 0px;
+        }
+
+        .aa {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .bb {
+            margin-bottom: 30px;
+            color: #666;
+        }
+
+        .bb a {
+            color: #666;
+            text-decoration: none;
+        }
+
+        .cc {
+            display: flex;
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .dd {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .ee {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+        }
+
+        .ff {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .gg {
+            width: 50px;
+            height: 50px;
+            background-color: #E25454;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 22px;
+        }
+
+        .hh {
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .ii {
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .ii p {
+            margin: 8px 0;
+        }
+
+        .jj {
+            border: none;
+            border-top: 1px solid #ddd;
+            margin: 20px 0;
+        }
+
+        .kk {
+            flex: 2;
+            background: white;
+            padding: 35px;
+            border-radius: 8px;
+        }
+
+        .ll {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .mm {
+            flex: 1;
+        }
+
+        .nn {
+            width: 100%;
+            padding: 14px 18px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 14px;
+            background-color: #f8f8f8;
+        }
+
+        .nn:focus {
+            outline: none;
+            border-color: #E25454;
+            background-color: white;
+        }
+
+        .oo {
+            width: 100%;
+            padding: 14px 18px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 14px;
+            background-color: #f8f8f8;
+            min-height: 180px;
+           
+            font-family: Arial, sans-serif;
+        }
+
+       
+        .pp {
+            display: flex;
+            justify-content: flex-end;
+            margin-top: 20px;
+        }
+
+        .qq {
+            background-color: #E25454;
+            color: white;
+            padding: 15px 45px;
+            border: none;
+            border-radius: 5px;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        .qq:hover {
+            background-color: #d14444;
+        }
+.superenigma {
+            background-color: #ff6b6b;
+            color: white;
+            padding: 40px 20px;
+            margin-top: 80px;
+         
+        }
+        
+        .enigma {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            gap: 50px;
+        }
+        
+     
+        
+        .sigma h3 {
+            font-size: 16px;
+            margin-bottom: 15px;
+        }
+        
+        .sigma p, .sigma a {
+            font-size: 13px;
+            color: white;
+            text-decoration: none;
+            line-height: 2;
+            display: block;}
+       
+     .savg {
+            background-color: #ff6b6b;
+            color: white;
+            text-align: center;
+            padding: 8px;
+            font-size: 12px;
+         }
+        
+        .naynanay {
+            background-color: white;
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+           }
+        
+        .lego {
+            font-size: 20px;
+            font-weight: bold;
+            color: #333;
+        }
+        
+        .mau {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+        
+        .mau a {
+            text-decoration: none;
+            color: #666;
+            font-size: 14px;
+        }
+          .btn {
+    background-color: #ff4444;
+            color: white;
+            padding: 6px 15px;
+            border: none;
+            cursor: pointer;
+            border-radius: 3px;
+         text-decoration: none;
+        }
+        
+        .sea {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        
+        }
+        
+        .sear {
+            padding: 6px;
+            border: 1px solid #ddd;
+            width: 200px;
+        }
+        
+
+         @media (min-width: 601px) and (max-width: 992px) {
+
+  .aa {
+    padding: 15px;
+  }
+
+  .cc {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .ll {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .mm {
+    width: 100%;
+  }
+
+  .enigma {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .pp {
+    justify-content: center;
+  }
+
+  .qq {
+    min-width: 200px;
+  }
+}

@@ -1,0 +1,245 @@
+   * {
+            margin: 0;
+            padding: 0;
+            
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+          
+           
+        }
+        
+        .a {
+            background-color: #dc3545;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            font-size: 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-bottom: 30px;
+            display: inline-block;
+        }
+        
+        .b {
+            background-color: white;
+            padding: 50px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            max-width: 1200px;
+        }
+        
+        .c {
+            color: #dc3545;
+            font-size: 42px;
+            font-weight: bold;
+            margin-bottom: 30px;
+        }
+        
+        .d {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #000;
+        }
+        
+        .e {
+            font-weight: bold;
+        }
+        
+        .f {
+            font-weight: normal;
+        }
+        .superenigma {
+            background-color: #ff6b6b;
+            color: white;
+            padding: 40px 20px;
+            margin-top: 80px;
+         
+        }
+        
+        .enigma {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            gap: 50px;
+        }
+        
+     
+        
+        .sigma h3 {
+            font-size: 16px;
+            margin-bottom: 15px;
+        }
+        
+        .sigma p, .sigma a {
+            font-size: 13px;
+            color: white;
+            text-decoration: none;
+            line-height: 2;
+            display: block;}
+              .savg {
+            background-color: #ff6b6b;
+            color: white;
+            text-align: center;
+            padding: 8px;
+            font-size: 12px;
+         }
+     .savg {
+            background-color: #ff6b6b;
+            color: white;
+            text-align: center;
+            padding: 8px;
+            font-size: 12px;
+         }
+        
+        .naynanay {
+            background-color: white;
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+           }
+        
+        .lego {
+            font-size: 20px;
+            font-weight: bold;
+            color: #333;
+        }
+        
+        .mau {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+        
+        .mau a {
+            text-decoration: none;
+            color: #666;
+            font-size: 14px;
+        }
+          .btn {
+            background-color: #ff4444;
+            color: white;
+            padding: 6px 15px;
+            border: none;
+            cursor: pointer;
+            border-radius: 3px;
+          
+        }
+        
+        .sea {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        
+        }
+        
+        .sear {
+            padding: 6px;
+            border: 1px solid #ddd;
+            width: 200px;
+        }
+        .aspon{
+margin: 100px;
+        }
+
+
+
+@media (max-width: 900px) {
+
+  .naynanay {
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+  }
+
+  .mau {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .sea {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .sear {
+    width: 100%;
+  }
+
+  .aspon {
+    margin: 20px;
+  }
+
+  .b {
+    padding: 25px;
+  }
+
+  .enigma {
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .sigma {
+    text-align: center;
+  }
+}
+
+
+@media (max-width: 600px) {
+
+  .c {
+    font-size: 30px;
+    text-align: center;
+  }
+
+  .d {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .a {
+    width: 100%;
+    text-align: center;
+  }
+
+  .b {
+    padding: 20px;
+  }
+
+  .aspon {
+    margin: 10px;
+  }
+
+  .naynanay {
+    padding: 10px;
+  }
+
+  .lego {
+    font-size: 16px;
+  }
+
+  .mau a {
+    font-size: 13px;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  .sea {
+    width: 100%;
+  }
+
+  .sear {
+    width: 100%;
+  }
+
+  .sigma h3 {
+    font-size: 15px;
+  }
+
+  .sigma p, .sigma a {
+    font-size: 12px;
+  }
+}

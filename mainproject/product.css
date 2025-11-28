@@ -1,0 +1,219 @@
+body{
+padding: 0px;
+margin: 0px;
+
+.ada{
+    margin: 100px;
+
+
+
+
+
+
+
+}
+}
+
+.B {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.C {
+  display: flex;
+  gap: 40px;
+}
+
+
+.Sigma {
+  width: 250px;
+  border-right: 1px solid #ddd;
+  padding-right: 20px;
+}
+
+.D {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 15px;
+}
+
+.E, .G {
+  margin-top: 15px;
+}
+
+.F {
+  font-weight: bold;
+  cursor: pointer;
+  margin: 6px 0;
+}
+
+.OE {
+  font-size: 18px;
+  color: gold;
+  cursor: pointer;
+  margin: 2px 0;
+}
+
+
+.Enigma {
+  flex: 1;
+}
+
+.H {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.I {
+  background: red;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+}
+
+.J {
+  padding: 8px;
+  border-radius: 8px;
+}
+
+
+.K {
+  display: flex;
+  gap: 40px;
+}
+
+
+.AUF {
+  width: 220px;
+  text-align: center;
+}
+
+.L {
+  width: 100%;
+  height: 170px;
+  background: #f5f5f5;
+  object-fit: contain;
+  padding: 8px;
+}
+
+.M {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.N {
+  color: red;
+  font-weight: bold;
+}
+
+.Stars {
+  color: gold;
+  font-size: 16px;
+}
+
+.O {
+  font-size: 12px;
+  color: gray;
+}
+
+.P {
+  width: 100%;
+  padding: 10px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  margin-top: 8px;
+}
+.superenigma {
+            background-color: #ff6b6b;
+            color: white;
+            padding: 40px 20px;
+            margin-top: 80px;
+         
+        }
+        
+        .enigma {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            gap: 50px;
+        }
+        
+     
+        
+        .sigma h3 {
+            font-size: 16px;
+            margin-bottom: 15px;
+        }
+        
+        .sigma p, .sigma a {
+            font-size: 13px;
+            color: white;
+            text-decoration: none;
+            line-height: 2;
+            display: block;}
+              .savg {
+            background-color: #ff6b6b;
+            color: white;
+            text-align: center;
+            padding: 8px;
+            font-size: 12px;
+         }
+     .savg {
+            background-color: #ff6b6b;
+            color: white;
+            text-align: center;
+            padding: 8px;
+            font-size: 12px;
+         }
+        
+        .naynanay {
+            background-color: white;
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+           }
+        
+        .lego {
+            font-size: 20px;
+            font-weight: bold;
+            color: #333;
+        }
+        
+        .mau {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+        
+        .mau a {
+            text-decoration: none;
+            color: #666;
+            font-size: 14px;
+        }
+          .btn {
+            background-color: #ff4444;
+            color: white;
+            padding: 6px 15px;
+            border: none;
+            cursor: pointer;
+            border-radius: 3px;
+         text-decoration: none;
+        }
+        
+        .sea {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        
+        }
+        
+        .sear {
+            padding: 6px;
+            border: 1px solid #ddd;
+            width: 200px;
+        }
+        
